@@ -1,0 +1,13 @@
+Backbone comparison (test macro-F1, mean +- std over folds)
+
+                                f1_mean  f1_std  acc_mean  folds  runs      lr    cw  params_m  best_epoch  train_s  Cargo  Fishing  Tanker
+name                init                                                                                                                   
+convnext_tiny       pretrained    0.699   0.043     0.710      5    15  0.0003  sqrt    27.819       6.267   62.140  0.752    0.546   0.850
+resnet18            pretrained    0.669   0.030     0.694      5    15  0.0003  sqrt    11.172       5.467   29.547  0.732    0.502   0.897
+tf_efficientnetv2_s pretrained    0.660   0.059     0.656      5    15   0.001  sqrt    20.181       5.400   73.773  0.670    0.572   0.785
+densenet121         pretrained    0.656   0.065     0.653      5    15  0.0003  sqrt     6.951       5.733   67.953  0.667    0.558   0.820
+vgg11_bn            pretrained    0.640   0.075     0.625      5    15  0.0001  sqrt   128.783       3.733   77.853  0.638    0.544   0.813
+
+
+Decision rule (fixed in advance):
+[pretrained] best mean macro-F1: convnext_tiny (0.699 +- 0.043). Within one std of it: convnext_tiny, resnet18, tf_efficientnetv2_s. Cheapest of those by params_m: resnet18.

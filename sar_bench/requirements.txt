@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+numpy
+pandas
+scikit-learn
+tifffile
+matplotlib
+# after your first successful run, record exact versions for reproducibility:
+#   pip freeze > requirements-lock.txt

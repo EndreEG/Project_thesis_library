@@ -1,0 +1,6 @@
+name,init,f1_mean,f1_std,acc_mean,folds,runs,lr,cw,params_m,best_epoch,train_s,Cargo,Fishing,Tanker
+convnext_tiny,pretrained,0.6985,0.0429,0.7096,5,15,0.0003,sqrt,27.819,6.2667,62.14,0.7519,0.5464,0.8496
+resnet18,pretrained,0.6694,0.0304,0.6939,5,15,0.0003,sqrt,11.172,5.4667,29.5467,0.732,0.5017,0.8966
+tf_efficientnetv2_s,pretrained,0.6598,0.0587,0.6563,5,15,0.001,sqrt,20.181,5.4,73.7733,0.6704,0.5721,0.7849
+densenet121,pretrained,0.6556,0.0647,0.6529,5,15,0.0003,sqrt,6.951,5.7333,67.9533,0.6665,0.5576,0.8202
+vgg11_bn,pretrained,0.6396,0.0754,0.6253,5,15,0.0001,sqrt,128.783,3.7333,77.8533,0.6376,0.5443,0.8125
